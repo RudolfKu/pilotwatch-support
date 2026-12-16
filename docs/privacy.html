@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PilotWatch 2.0 – Support &amp; Datenschutz / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --text: #142033;
+      --muted: #52627a;
+      --accent: #0f52ba;
+      --border: #dce3ee;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1320;
+        --card: #121e31;
+        --text: #eef3fa;
+        --muted: #9eb0c9;
+        --accent: #4da3ff;
+        --border: #22344f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px 48px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0; font-size: 1.75rem; }
+    .subtitle { color: var(--muted); font-size: 0.95rem; margin-top: 2px; }
+    .lang-switch button {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 18px;
+    }
+    h2 { margin-top: 0; font-size: 1.2rem; }
+    h3 { font-size: 1rem; margin-bottom: 4px; }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+    [data-lang="en"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>PilotWatch 2.0</h1>
+        <div class="subtitle" data-lang="de">Cockpit-Timer, Flugbuch &amp; Checklisten für iPhone und Apple Watch</div>
+        <div class="subtitle" data-lang="en">Cockpit Timer, Logbook &amp; Checklists for iPhone and Apple Watch</div>
+      </div>
+      <div class="lang-switch">
+        <button id="btn-de" class="active" onclick="setLang('de')">Deutsch</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- DEUTSCH -->
+    <div data-lang="de">
+      <section id="support-de">
+        <h2>Support &amp; Kontakt</h2>
+        <p>Bei Fragen, Fehlerberichten oder Verbesserungsvorschlägen zu <strong>PilotWatch 2.0</strong> erreichst du den Entwickler direkt per E-Mail:</p>
+        <ul>
+          <li><strong>Entwickler / Verantwortlicher:</strong> Rudolf Kunkel</li>
+          <li><strong>E-Mail:</strong> <a href="mailto:redbaron.rudi@gmail.com">redbaron.rudi@gmail.com</a></li>
+          <li><strong>Plattformen:</strong> iOS (iPhone) &amp; watchOS (Apple Watch)</li>
+        </ul>
+        <h3>Kurzanleitung</h3>
+        <ul>
+          <li><strong>Flugphasen &amp; UTC-Zeiten:</strong> Alle Zeitstempel (<em>Block Off</em>, <em>Takeoff</em>, <em>Touch &amp; Go</em>, <em>Landung</em>, <em>Taxi In</em>, <em>Block On</em>) werden automatisch in <strong>UTC</strong> erfasst und zwischen iPhone und Apple Watch synchronisiert.</li>
+          <li><strong>Flugbuch:</strong> Beim Setzen von <em>Block On</em> wird der Flug automatisch inklusive ICAO-Flugregel (VFR, IFR, Y, Z, SVFR), Kennzeichen, Typ und Crew-Rollen archiviert.</li>
+        </ul>
+      </section>
+
+      <section id="privacy-de">
+        <h2>Datenschutzerklärung (DSGVO / App Store)</h2>
+        <p><strong>Stand:</strong> Dezember 2026</p>
+        <h3>1. Grundsatz: 100 % lokale Datenhaltung</h3>
+        <p><strong>PilotWatch 2.0</strong> wurde nach dem Prinzip „Privacy by Design“ entwickelt. Es werden <strong>keinerlei personenbezogene Daten an Server des Entwicklers oder an Dritte übertragen</strong>.</p>
+        <h3>2. Welche Daten werden auf deinem Gerät gespeichert?</h3>
+        <p>Alle von dir eingegebenen Daten – darunter Flugzeiten, Flugplätze (ICAO), Luftfahrzeugkennzeichen, Crew-Namen, Checklisten, Cockpit-Notizen und Standardeinstellungen – werden ausschließlich lokal im geschützten App-Speicher (<em>Application Support</em>) deines iPhones bzw. deiner Apple Watch gespeichert.</p>
+        <h3>3. Synchronisation zwischen iPhone und Apple Watch</h3>
+        <p>Der Datenabgleich zwischen deinem iPhone und deiner gekoppelten Apple Watch erfolgt direkt und verschlüsselt über Apples systemeigenes <em>WatchConnectivity</em>-Framework. Es findet kein externer Cloud-Upload statt.</p>
+        <h3>4. Keine Analyse-Tools, kein Tracking, keine Werbung</h3>
+        <p>PilotWatch 2.0 verwendet keine Analyse-SDKs, keine Werbenetzwerke, keine Cookies und kein Nutzer-Tracking.</p>
+        <h3>5. Deine Rechte (Auskunft, Berichtigung, Löschung)</h3>
+        <p>Da sämtliche Daten ausschließlich lokal auf deinen eigenen Geräten liegen, hast du jederzeit die volle Kontrolle: Du kannst einzelne Einträge direkt in der App bearbeiten oder löschen bzw. durch Deinstallation der App sämtliche App-Daten vollständig von deinem Gerät entfernen.</p>
+      </section>
+
+      <section id="disclaimer-de">
+        <h2>Luftfahrt-Sicherheitshinweis</h2>
+        <p><strong>PilotWatch 2.0</strong> ist ein unverbindliches digitales Hilfsmittel zur persönlichen Unterstützung und kein durch Luftfahrtbehörden (EASA, LBA, FAA) zertifiziertes Avionik-System. Die App ersetzt weder Bordinstrumente noch das genehmigte Flughandbuch (AFM/POH) oder amtliche Luftfahrtinformationen (AIP/NOTAM). Die alleinige Verantwortung für die sichere Flugdurchführung liegt jederzeit beim verantwortlichen Luftfahrzeugführer (Pilot-in-Command).</p>
+      </section>
+    </div>
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <section id="support-en">
+        <h2>Support &amp; Contact</h2>
+        <p>For questions, bug reports, or feedback regarding <strong>PilotWatch 2.0</strong>, please contact the developer directly:</p>
+        <ul>
+          <li><strong>Developer:</strong> Rudolf Kunkel</li>
+          <li><strong>Email:</strong> <a href="mailto:redbaron.rudi@gmail.com">redbaron.rudi@gmail.com</a></li>
+          <li><strong>Platforms:</strong> iOS (iPhone) &amp; watchOS (Apple Watch)</li>
+        </ul>
+        <h3>Quick Guide</h3>
+        <ul>
+          <li><strong>Flight Phases &amp; UTC Timestamps:</strong> All timestamps (<em>Block Off</em>, <em>Takeoff</em>, <em>Touch &amp; Go</em>, <em>Landing</em>, <em>Taxi In</em>, <em>Block On</em>) are recorded in <strong>UTC</strong> and synced between iPhone and Apple Watch.</li>
+          <li><strong>Logbook:</strong> Selecting <em>Block On</em> automatically archives the flight with ICAO flight rules (VFR, IFR, Y, Z, SVFR), aircraft registration, ICAO type, and crew roles.</li>
+        </ul>
+      </section>
+
+      <section id="privacy-en">
+        <h2>Privacy Policy</h2>
+        <p><strong>Effective Date:</strong> December 2026</p>
+        <h3>1. Local-Only Data Processing</h3>
+        <p><strong>PilotWatch 2.0</strong> operates entirely on your devices. <strong>No personal data is collected, transmitted to developer servers, or shared with third parties.</strong></p>
+        <h3>2. Data Stored on Your Device</h3>
+        <p>All entries you create—including flight timestamps, ICAO airport codes, aircraft registrations, crew names, checklists, cockpit notes, and preferences—are stored exclusively in the local app container (<em>Application Support</em>) on your iPhone and Apple Watch.</p>
+        <h3>3. iPhone &amp; Apple Watch Synchronization</h3>
+        <p>Data synchronization between your iPhone and paired Apple Watch uses Apple’s encrypted <em>WatchConnectivity</em> framework directly between your devices without external cloud servers.</p>
+        <h3>4. No Analytics, Tracking, or Advertising</h3>
+        <p>PilotWatch 2.0 does not integrate third-party analytics SDKs, advertising frameworks, cookies, or tracking technologies.</p>
+        <h3>5. Your Rights &amp; Data Deletion</h3>
+        <p>Because all data remains solely on your personal devices, you retain full control at all times and can edit or delete logbook entries directly inside the app or remove all stored data by uninstalling the app.</p>
+      </section>
+
+      <section id="disclaimer-en">
+        <h2>Aviation Safety Disclaimer</h2>
+        <p><strong>PilotWatch 2.0</strong> is a non-binding supplemental aid and is not certified by any aviation authority (EASA, LBA, FAA). It does not replace certified aircraft instruments, the approved Aircraft Flight Manual (AFM/POH), or official aeronautical publications (AIP/NOTAM). The Pilot-in-Command (PIC) remains solely responsible for safe flight operations at all times.</p>
+      </section>
+    </div>
+
+    <footer>
+      &copy; 2026 Rudolf Kunkel &middot; PilotWatch 2.0
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('[data-lang]').forEach(el => {
+        el.style.display = (el.getAttribute('data-lang') === lang) ? 'block' : 'none';
+      });
+      document.getElementById('btn-de').classList.toggle('active', lang === 'de');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (!navigator.language.toLowerCase().startsWith('de')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
